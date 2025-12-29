@@ -12,7 +12,7 @@ const Hero = () => {
           <button className="rounded-full bg-[#0b48ed] border border-white text-white text-[15px]" style={{fontFamily: 'var(--font-jost)' ,padding: '10px 20px'}}>
             Book a Demo
           </button>
-          <button className="px-5 py-2.5 rounded-full bg-[#0b48ed] border border-white text-white">
+          <button className="rounded-full bg-[#0b48ed] border border-white text-white" style={{padding: '10px 20px'}}>
             <i className="ri-menu-fill"></i>
           </button>
         </div>

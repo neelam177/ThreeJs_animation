@@ -12,7 +12,10 @@ import Page7 from "../components/Page7";
 import Page8 from "../components/Page8";
 import Page9 from "../components/Page9";
 import Page10 from "../components/Page10";
+import Page11 from "../components/Page11";
+import Page12 from "../components/Page12";
 import Page13 from "../components/Page13";
+import Page14 from "../components/Page14";
 
 export default function Home() {
   useEffect(() => {
@@ -35,7 +38,10 @@ export default function Home() {
       <Page8 />
       <Page9 />
       <Page10 />
+      <Page11 />
+      {/* <Page12 /> */}
       <Page13 />
+      <Page14 />
     </main>
   );
 }

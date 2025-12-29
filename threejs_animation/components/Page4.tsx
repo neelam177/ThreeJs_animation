@@ -21,7 +21,7 @@ const Page4 = () => {
         scrollTrigger: {
           trigger: h1Ref.current,
           start: "top bottom",
-          end: "bottom top",
+          end: "20% top",
           scrub: 0.5,
         },
         stagger: 0.2,
